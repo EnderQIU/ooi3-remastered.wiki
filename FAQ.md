@@ -1,5 +1,5 @@
 # Trouble Shooter
-If the following can't resolve your problems or there are new problem not included, 
+If the following FAQ can't resolve your problems or there are new problem not included, 
  you are welcomed to [raise a issue](https://github.com/EnderQIU/ooi3-remastered/issues/new/choose)
  or check our [Issues Page](https://github.com/EnderQIU/ooi3-remastered/issues).
 
