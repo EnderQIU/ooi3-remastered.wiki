@@ -5,7 +5,7 @@ If the following can't resolve your problems or there are new problem not includ
 
 1. Q: Any *Permission Denied* error:
 
-A: `chown -R www-data:www-data /srv/ooi3-remastered/`
+A: `chown -R www-data:www-data /srv/ooi3-remastered/src/`
 
 2. Q: Got `local.Error: unsupported locale setting`:
 
