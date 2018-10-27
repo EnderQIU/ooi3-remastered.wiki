@@ -21,4 +21,4 @@ Following four environment variables should be set if use the tweets feature.
 | TOKEN_SECRET       | Token secret for twitter developers        |
 
 ## Deploy
-Please refer to the example configuration file in the [deploy/](https://github.com/EnderQIU/ooi3-remastered/tree/master/deploy) directory of the source code.
+Please refer to the example configuration files in the [deploy/](https://github.com/EnderQIU/ooi3-remastered/tree/master/deploy) directory of the source code.
