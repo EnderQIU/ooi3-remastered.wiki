@@ -11,7 +11,7 @@ please see the [FAQ]() part.
 - python 3.5 or higher
 
 ## Set the Environment Variables
-Following four environment variables should be set if use the tweets feature.
+REQUIRED: Following four environment variables should be set if use the tweets feature.
 
 | KEY                | VALUE                                      |
 | :----------------- | :----------------------------------------- |
@@ -19,6 +19,14 @@ Following four environment variables should be set if use the tweets feature.
 | SECRET_KEY         | Consumer API secret for twitter developers |
 | ACCESS_TOKEN       | Access token for twitter developers        |
 | TOKEN_SECRET       | Token secret for twitter developers        |
+
+
+Optional: Following environment variables are used for enabling some feature.
+
+| KEY           | VALUE  | DESCRIPTION                                 | DEFAULT |
+| ------------- | ------ | ------------------------------------------- | ------- |
+| ENABLE_MINIFY | yes/no | Whether to minify the HTML                  | no      |
+| ASSETS_DEBUG  | yes/no | Whether to collect js & css and minify them | no      |
 
 ## Deploy
 Please refer to the example configuration files in the [deploy/](https://github.com/EnderQIU/ooi3-remastered/tree/master/deploy) directory of the source code.
