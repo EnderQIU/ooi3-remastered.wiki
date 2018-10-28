@@ -21,7 +21,7 @@ REQUIRED: Following four environment variables should be set if use the tweets f
 | TOKEN_SECRET       | Token secret for twitter developers        |
 
 
-Optional: Following environment variables are used for enabling some feature.
+Optional: Following environment variables are used for development.
 
 | KEY           | VALUE  | DESCRIPTION                                 | DEFAULT |
 | ------------- | ------ | ------------------------------------------- | ------- |
