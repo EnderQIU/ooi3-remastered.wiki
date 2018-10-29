@@ -1,1 +1,1 @@
-[Getting Started](https://github.com/EnderQIU/ooi3-remastered/wiki/Getting-Started) - [FAQ](https://github.com/EnderQIU/ooi3-remastered/wiki/FAQ) - [About API Version](https://github.com/EnderQIU/ooi3-remastered/wiki/About-API-Version)
+[Getting Started](https://github.com/EnderQIU/ooi3-remastered/wiki/Getting-Started) - [FAQ](https://github.com/EnderQIU/ooi3-remastered/wiki/FAQ) - [About API Version](https://github.com/EnderQIU/ooi3-remastered/wiki/About-API-Version) - [For Developer](https://github.com/EnderQIU/ooi3-remastered/wiki/For-Developer)
