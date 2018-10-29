@@ -12,6 +12,7 @@ please see the [FAQ]() part.
 
 ## Set the Environment Variables
 REQUIRED: This environment variable must be set.
+
 | KEY         | VALUE                              |
 | :---------- | :--------------------------------- |
 | API_VERSION | The newest API version of Kancolle |
@@ -24,6 +25,7 @@ For now it is `4.2.1.0`. See more in the [About API Version](https://github.com/
 
 
 RECOMMENDED: Following four environment variables should be set if use the tweets feature.
+
 | KEY                  | VALUE                                      |
 | :------------------- | :----------------------------------------- |
 | TWITTER_ACCESS_KEY   | Consumer API key for twitter developers    |
