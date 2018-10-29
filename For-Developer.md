@@ -6,7 +6,7 @@ We have done something to simplify the process of development.
 Now you can register the listeners called `beforeXhrSend` and `onXhrReceive` to retrieve data sent from `/kcsapi`.
 No worries about this will modify the original data because it just is a copy.
 
-## How to sent something from the game iframe while local debugging if I can't start the game locally?
+## How to sent something from the game iframe while local debugging without starting the game?
 First, you should set the `FLASK_ENV` to 'development' and there will be a `Do not start game` choice
 on the login page. 
 
