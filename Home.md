@@ -8,3 +8,4 @@ solutions of problems you might meet.
 1. [Getting Started](https://github.com/EnderQIU/ooi3-remastered/wiki/Getting-Started)
 2. [FAQ](https://github.com/EnderQIU/ooi3-remastered/wiki/FAQ)
 3. [About API Version](https://github.com/EnderQIU/ooi3-remastered/wiki/About-API-Version)
+4. [For Developer](https://github.com/EnderQIU/ooi3-remastered/wiki/For-Developer)
