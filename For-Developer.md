@@ -7,7 +7,7 @@ No worries about this will modify the original data because it is a copy.
 ## How to sent something from the game iframe while local debugging if I can't start the game locally?
 First, you should set the `FLASK_ENV` to 'development' and there will be a `Do not start game` choice
 on the login page. By selecting it there will show a local test page rather than the official game board.
-On the buttom of it there will be a "shell-like" console, where can input some script in it.
+On the bottom of it there will be a "shell-like" console, where can input some script in it.
 Next is the most exciting part. You can input something in the console like `axios.get(url='/example', ...)`,
 What you have done there is the same as Kancolle's scripts do. And these requests will be hooked by
 an interceptor. For catching it, all you need to do is adding a listener callback such as
