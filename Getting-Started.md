@@ -11,22 +11,28 @@ please see the [FAQ]() part.
 - python 3.5 or higher
 
 ## Set the Environment Variables
-REQUIRED: Following four environment variables should be set if use the tweets feature.
+REQUIRED: This environment variable must be set.
+| KEY         | VALUE                              |
+| :---------- | :--------------------------------- |
+| API_VERSION | The newest API version of Kancolle |
 
-| KEY                | VALUE                                      |
-| :----------------- | :----------------------------------------- |
-| ACCESS_KEY         | Consumer API key for twitter developers    |
-| SECRET_KEY         | Consumer API secret for twitter developers |
-| ACCESS_TOKEN       | Access token for twitter developers        |
-| TOKEN_SECRET       | Token secret for twitter developers        |
-| API_VERSION        | The newest API version of Kancolle         |
 
 You can get the newest API version by watch the request of the 
 [official site](http://www.dmm.com/netgame/social/-/gadgets/=/app_id=854854/)
 which starts with `index.php` and it contains a parameter named `api_version`.
 For now it is `4.2.1.0`. See more in the [About API Version](https://github.com/EnderQIU/ooi3-remastered/wiki/About-API-Version) page.
 
-Optional: Following environment variables are used for development.
+
+RECOMMENDED: Following four environment variables should be set if use the tweets feature.
+| KEY                  | VALUE                                      |
+| :------------------- | :----------------------------------------- |
+| TWITTER_ACCESS_KEY   | Consumer API key for twitter developers    |
+| TWITTER_SECRET_KEY   | Consumer API secret for twitter developers |
+| TWITTER_ACCESS_TOKEN | Access token for twitter developers        |
+| TWITTER_TOKEN_SECRET | Token secret for twitter developers        |
+
+
+OPTIONAL: Following environment variables are used for development.
 
 | KEY           | VALUE  | DESCRIPTION                                 | DEFAULT |
 | ------------- | ------ | ------------------------------------------- | ------- |
@@ -69,6 +75,8 @@ apt-get install redis-server
 # In src/ dir
 flask run
 ```
+
+See more in [For Developer](https://github.com/EnderQIU/ooi3-remastered/wiki/For-Developer) page if you want to become a contributor.
 
 ## Deploy
 Please refer to the example configuration files in the [deploy/](https://github.com/EnderQIU/ooi3-remastered/tree/master/deploy) directory of the source code.
