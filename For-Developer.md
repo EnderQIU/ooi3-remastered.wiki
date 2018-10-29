@@ -1,7 +1,9 @@
 # For Developer
+This part of wiki is for developers who want to contributing plugins for ooi3-remastered.
+We have done something to simplify the process of development.
 
 ## How to get data sent from kcsapi?
-Now you can apply the listener called `beforeXhrSend` and `onXhrReceive` to retrieve data sent from `/kcsapi`.
+Now you can register the listeners called `beforeXhrSend` and `onXhrReceive` to retrieve data sent from `/kcsapi`.
 No worries about this will modify the original data because it just is a copy.
 
 ## How to sent something from the game iframe while local debugging if I can't start the game locally?
@@ -19,7 +21,7 @@ like `axios.get(url='/example', ...)`. What you have done here **is the same** a
 Kancolle's scripts do. And these requests will be hooked by an interceptor.
 
 
-For catching it, all you need to do is adding a listener callback such as
+For catching it, all you need to do is registering a listener callback such as
 `$.ooiXhrEventEmitter.on('beforeXhrSend', function(config){...});` or 
 `$.ooiXhrEventEmitter.on('onXhrReceive', function(response){...});`. 
 See implementation details in 
