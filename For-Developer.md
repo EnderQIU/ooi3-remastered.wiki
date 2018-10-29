@@ -21,5 +21,6 @@ Kancolle's scripts do. And these requests will be hooked by an interceptor.
 
 For catching it, all you need to do is adding a listener callback such as
 `$.ooiXhrEventEmitter.on('beforeXhrSend', function(config){...});` or 
-`$.ooiXhrEventEmitter.on('onXhrReceive', function(response){...});`. See details in 
+`$.ooiXhrEventEmitter.on('onXhrReceive', function(response){...});`. 
+See implementation details in 
 [ooi-xhrhook.js](https://github.com/EnderQIU/ooi3-remastered/blob/master/static/js/ooi-xhrhook.js).
