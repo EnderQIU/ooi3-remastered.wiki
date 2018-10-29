@@ -33,5 +33,42 @@ Optional: Following environment variables are used for development.
 | ENABLE_MINIFY | yes/no | Whether to minify the HTML                  | no      |
 | ASSETS_DEBUG  | yes/no | Whether to collect js & css and minify them | no      |
 
+## Setup
+1. Clone this repository into your working directory.
+```
+mkdir ooi3/
+cd ooi3/
+git clone git@github.com:EnderQIU/ooi3-remastered.git src/
+```
+
+2. Setup vertualenv
+```
+# If not installed
+apt-get install python-virtualenv
+
+# Then
+virtualenv venv -p python3
+source venv/bin/activate
+```
+
+3. Install the requirement packages.
+```
+cd src/
+pip install -r requirements.txt
+```
+
+4. Install Redis
+```
+apt-get install redis-server
+```
+
+5. Set environment variables (See above).
+
+6. Run flask app.
+```
+# In src/ dir
+flask run
+```
+
 ## Deploy
 Please refer to the example configuration files in the [deploy/](https://github.com/EnderQIU/ooi3-remastered/tree/master/deploy) directory of the source code.
