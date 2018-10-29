@@ -19,7 +19,12 @@ REQUIRED: Following four environment variables should be set if use the tweets f
 | SECRET_KEY         | Consumer API secret for twitter developers |
 | ACCESS_TOKEN       | Access token for twitter developers        |
 | TOKEN_SECRET       | Token secret for twitter developers        |
+| API_VERSION        | The newest API version of Kancolle         |
 
+You can get the newest API version by watch the request of the 
+[official site](http://www.dmm.com/netgame/social/-/gadgets/=/app_id=854854/)
+which starts with `index.php` and it contains a parameter named `api_version`.
+For now it is `4.2.1.0`. See more in the [About API Version](https://github.com/EnderQIU/ooi3-remastered/wiki/About-API-Version) page.
 
 Optional: Following environment variables are used for development.
 
