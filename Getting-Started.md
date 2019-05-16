@@ -11,7 +11,11 @@ please see the [FAQ]() part.
 - python 3.5 or higher
 
 ## Set the Environment Variables
-REQUIRED: This environment variable must be set.
+
+Set the following variables in `config.ini` file, you can get it by copying `config.example.ini`.
+
+
+REQUIRED: This variable must be set.
 
 | KEY         | VALUE                              |
 | :---------- | :--------------------------------- |
@@ -21,10 +25,10 @@ REQUIRED: This environment variable must be set.
 You can get the newest API version by watch the request of the 
 [official site](http://www.dmm.com/netgame/social/-/gadgets/=/app_id=854854/)
 which starts with `index.php` and it contains a parameter named `api_version`.
-For now it is `4.2.1.0`. See more in the [About API Version](https://github.com/EnderQIU/ooi3-remastered/wiki/About-API-Version) page.
+For now it is `4.3.6.0`. See more in the [About API Version](https://github.com/EnderQIU/ooi3-remastered/wiki/About-API-Version) page.
 
 
-RECOMMENDED: Following four environment variables should be set if use the tweets feature.
+RECOMMENDED: Following four variables should be set if use the tweets feature.
 
 | KEY                  | VALUE                                      |
 | :------------------- | :----------------------------------------- |
@@ -34,7 +38,7 @@ RECOMMENDED: Following four environment variables should be set if use the tweet
 | TWITTER_TOKEN_SECRET | Token secret for twitter developers        |
 
 
-OPTIONAL: Following environment variables are used for development.
+OPTIONAL: Following variables are used for development.
 
 | KEY           | VALUE  | DESCRIPTION                                 | DEFAULT |
 | ------------- | ------ | ------------------------------------------- | ------- |
